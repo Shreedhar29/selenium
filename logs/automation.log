@@ -1,0 +1,166 @@
+2026-06-17 23:58:09,952 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-17 23:59:03,312 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-17 23:59:08,579 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 01:05:39,998 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 01:05:42,945 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 01:23:37,601 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 01:23:39,718 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 01:23:58,040 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 01:23:59,217 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 01:24:34,581 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 01:24:35,737 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 12:28:42,667 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 12:28:45,361 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 12:48:47,368 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 12:48:49,553 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 12:49:38,244 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 12:49:39,438 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 12:50:50,252 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 12:50:51,420 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:03:37,318 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:03:39,501 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:04:27,920 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:04:29,366 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:09:02,461 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:09:04,262 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:18:07,102 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:18:08,973 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:18:21,874 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:18:21,892 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:18:22,781 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:18:32,820 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:20:18,312 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:20:19,445 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:20:41,216 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:20:41,229 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:20:42,123 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:20:55,233 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:24:04,605 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:24:05,791 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:24:26,119 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:24:26,135 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:24:26,973 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:24:39,963 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:27:08,749 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:27:10,885 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:27:34,195 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:27:34,211 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:27:35,345 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:27:47,825 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:34:57,457 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:35:00,141 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:35:18,023 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 13:35:18,051 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:35:19,102 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 13:35:31,986 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 15:59:53,325 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 15:59:57,096 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:00:16,782 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:00:16,792 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:00:17,518 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:00:32,893 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:01:19,000 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:01:20,274 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:01:34,531 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:01:34,539 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:01:35,569 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:01:47,968 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:02:39,317 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:40,648 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:42,957 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:02:42,968 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:43,722 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:46,014 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:02:46,019 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:46,821 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:49,077 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:02:49,087 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:49,876 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:52,191 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:02:52,200 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:02:52,874 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:03:07,544 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:03:07,547 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:03:08,366 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:03:12,875 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:12:49,194 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:12:51,031 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:12:53,484 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:12:53,493 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:12:54,394 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:12:56,636 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:12:56,639 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:12:57,372 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:12:59,486 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:12:59,489 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:13:00,198 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:13:02,448 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:13:02,451 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:13:03,134 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:13:16,754 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:13:16,761 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:13:17,482 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:13:22,368 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:32:04,177 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:32:05,757 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:32:19,313 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:32:19,320 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:32:20,048 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:32:33,623 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:32:33,626 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:32:34,332 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:32:47,750 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:32:47,754 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:32:48,430 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:33:01,788 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:33:01,795 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:33:02,486 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:33:16,078 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 16:33:16,078 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:33:16,741 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 16:33:21,715 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:41:20,351 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:41:22,592 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:41:36,516 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:41:36,532 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:41:37,357 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:03,468 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:42:03,468 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:04,131 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:18,303 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:42:18,306 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:19,000 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:32,599 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:42:32,599 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:33,416 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:46,931 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:42:46,931 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:47,734 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:42:51,959 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:45:32,340 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:45:33,361 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:45:59,201 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:48:11,473 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:48:12,536 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:48:38,530 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:49:36,004 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:49:37,054 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:50:21,703 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-18 17:50:48,076 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:50:49,136 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-18 17:51:23,233 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-19 13:58:41,272 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-19 13:58:44,643 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-19 13:59:23,396 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-19 15:28:27,666 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-19 15:28:30,179 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-19 15:29:22,725 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-19 15:29:48,679 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-19 15:29:49,817 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-19 15:30:02,394 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-21 01:11:56,680 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-21 01:11:58,909 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-21 01:12:25,377 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
+2026-06-21 01:13:17,844 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-21 01:13:18,950 INFO  org.example.drivermanager.DriverObject - INFO Chrome Browser Initialized
+2026-06-21 01:13:45,159 INFO  org.example.drivermanager.DriverObject - INFO quiting driver... 
