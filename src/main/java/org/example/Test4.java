@@ -16,16 +16,16 @@ public class Test4 {
 
     @Test
     public void test4() throws IOException {
-//        WebDriver driver = new ChromeDriver();
-//        driver.get("https://the-internet.herokuapp.com");
-//        driver.switchTo().newWindow(WindowType.TAB);
-//        Set<String> lst = driver.getWindowHandles();
-//        Iterator<String> lstIt = lst.iterator();
-//        String parentWindow =lstIt .next();
-//        String childWinow = lstIt.next();
-//        driver.switchTo().window(parentWindow);
-//
-//        ExcelUtils.createExcel();
+        WebDriver driver = new ChromeDriver();
+        driver.get("https://the-internet.herokuapp.com");
+        driver.switchTo().newWindow(WindowType.TAB);
+        Set<String> lst = driver.getWindowHandles();
+        Iterator<String> lstIt = lst.iterator();
+        String parentWindow =lstIt .next();
+        String childWinow = lstIt.next();
+        driver.switchTo().window(parentWindow);
+
+        ExcelUtils.createExcel();
 
         LocalDate localDate = LocalDate.now().plusDays(29);
         System.out.println(localDate);
