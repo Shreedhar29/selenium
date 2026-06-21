@@ -15,6 +15,7 @@ public class Test1 {
     @Test
      public void test1(){
         driver=new ChromeDriver();
+
         driver = DriverObject.getDriver();
         driver.manage().window().fullscreen();
         driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
