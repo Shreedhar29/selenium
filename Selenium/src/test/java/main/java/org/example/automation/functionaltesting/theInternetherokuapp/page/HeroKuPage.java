@@ -1,4 +1,4 @@
-package org.example.automation.functionaltesting.theInternetherokuapp.page;
+package main.java.org.example.automation.functionaltesting.theInternetherokuapp.page;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;

@@ -1,8 +1,7 @@
-package org.example.automation.apitesting;
+package main.java.org.example.automation.apitesting;
 
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.specification.RequestSpecification;
-import org.apache.hc.core5.http.ContentType;
 
 import static io.restassured.RestAssured.given;
 

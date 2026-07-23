@@ -137,18 +137,6 @@
 
         <plugins>
 
-            <!-- Java Compiler -->
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.14.0</version>
-                <configuration>
-                    <source>21</source>
-                    <target>21</target>
-                </configuration>
-            </plugin>
-
-            <!-- TestNG Runner -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
@@ -160,14 +148,17 @@
                         <suiteXmlFile>testng.xml</suiteXmlFile>
                     </suiteXmlFiles>
 
+                    <!--suppress UnresolvedMavenProperty -->
+                    <groups>${groups}</groups>
+                    <!--suppress UnresolvedMavenProperty -->
+                    <excludedGroups>${excludedGroups}</excludedGroups>
+
                     <systemPropertyVariables>
                         <cucumber.publish.quiet>true</cucumber.publish.quiet>
                     </systemPropertyVariables>
 
                 </configuration>
-
             </plugin>
-
         </plugins>
 
     </build>

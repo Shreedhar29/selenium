@@ -1,4 +1,4 @@
-package org.example.automation.apitesting;
+package main.java.org.example.automation.apitesting;
 
 import jdk.jfr.DataAmount;
 import lombok.AllArgsConstructor;

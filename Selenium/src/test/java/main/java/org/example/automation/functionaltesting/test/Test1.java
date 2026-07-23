@@ -1,7 +1,7 @@
-package org.example.automation.functionaltesting.test;
+package main.java.org.example.automation.functionaltesting.test;
 
 import org.apache.commons.io.FileUtils;
-import org.example.automation.functionaltesting.page.FlipkartPage;
+import main.java.org.example.automation.functionaltesting.page.FlipkartPage;
 import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.interactions.Actions;

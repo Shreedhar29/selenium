@@ -1,17 +1,15 @@
-package org.example.automation.utils;
+package main.java.org.example.automation.utils;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.apache.poi.ss.usermodel.Row;
 import org.apache.poi.xssf.usermodel.XSSFSheet;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
-import org.example.automation.apitesting.User;
+import main.java.org.example.automation.apitesting.User;
 import org.testng.annotations.DataProvider;
 
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.net.HttpURLConnection;
-import java.net.MalformedURLException;
 import java.net.URL;
 
 public class ExcelUtils {

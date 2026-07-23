@@ -1,4 +1,4 @@
-package org.example.automation.functionaltesting.theInternetherokuapp.robot;
+package main.java.org.example.automation.functionaltesting.theInternetherokuapp.robot;
 
 import java.io.FileReader;
 import java.io.IOException;
@@ -9,7 +9,7 @@ public class Config {
     private static final Properties prop = new Properties();
 
     static {
-        try (FileReader reader = new FileReader("src/main/resources/application.properties")) {
+        try (FileReader reader = new FileReader("src/test/java/main/resources/application.properties")) {
             prop.load(reader);
         } catch (IOException e) {
             throw new RuntimeException("Failed to load application.properties", e);

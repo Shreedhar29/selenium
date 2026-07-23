@@ -1,4 +1,4 @@
-package org.example.automation.functionaltesting.theInternetherokuapp.robot;
+package main.java.org.example.automation.functionaltesting.theInternetherokuapp.robot;
 
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;

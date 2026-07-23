@@ -1,16 +1,13 @@
-package org.example.automation.functionaltesting.theInternetherokuapp.page;
+package main.java.org.example.automation.functionaltesting.theInternetherokuapp.page;
 
-import org.example.automation.functionaltesting.theInternetherokuapp.robot.JSutils;
+import main.java.org.example.automation.functionaltesting.theInternetherokuapp.robot.JSutils;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
-import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.testng.Assert;
-
-import java.awt.*;
 
 public class DynamicControlPage extends PageBase {
 
@@ -42,7 +39,7 @@ public class DynamicControlPage extends PageBase {
 
     public boolean dynamicControlFlow() {
 
-        dynamicControlsButton.click();
+       wait.until(ExpectedConditions.visibilityOf(dynamicControlsButton)).click();
 
         // Remove checkbox
         removeButton.click();
@@ -51,27 +48,22 @@ public class DynamicControlPage extends PageBase {
 
         // Add checkbox
         removeButton.click();
-        By checkbox = By.cssSelector(".example div[id='checkbox'] input");
+        By checkbox = By.cssSelector(".example #checkbox");
         wait.until(ExpectedConditions.visibilityOfElementLocated(checkbox));
-        WebElement checkboxElement = driver.findElement(checkbox);
+        Assert.assertTrue( wait.until(ExpectedConditions.visibilityOfElementLocated(checkbox)).isDisplayed());
 
-        Assert.assertTrue(checkboxElement.isDisplayed());
-        //Assert.assertTrue(checkboxButton.isDisplayed());
-
-        // Enable textbox
+//
+//        // Enable textbox
         JSutils.scrollIntoView(enableButton, driver);
         enableButton.click();
 
         wait.until(ExpectedConditions.elementToBeClickable(inputBox));
         inputBox.sendKeys("Selenium Practice");
-
+//
         // Disable textbox
         enableButton.click();
         wait.until(driver -> !inputBox.isEnabled());
-
-        Assert.assertFalse(inputBox.isEnabled());
-
-        return true;
+        return inputBox.isEnabled();
     }
 
 

@@ -1,6 +1,6 @@
-package org.example.automation.functionaltesting.theInternetherokuapp.Drivermanager;
+package main.java.org.example.automation.functionaltesting.theInternetherokuapp.Drivermanager;
 
-import org.example.automation.functionaltesting.theInternetherokuapp.robot.Config;
+import main.java.org.example.automation.functionaltesting.theInternetherokuapp.robot.Config;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
@@ -39,7 +39,11 @@ public class DriverManager {
 
     }
     public static WebDriver getDriver(){
-        if(tDriver.get()==null){ initDriver();}
+        if(tDriver.get()==null){ initDriver();
+        }System.out.println("Created Driver : "
+                + tDriver.get().hashCode()
+                + " Thread : "
+                + Thread.currentThread().getId());
         return  tDriver.get();
     }
     public static void quitDriver(){
