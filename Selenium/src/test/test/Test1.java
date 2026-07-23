@@ -1,4 +1,4 @@
-package org.example.automation.functionaltesting.theInternetherokuapp.test;
+package test.test;
 
 import org.example.automation.functionaltesting.theInternetherokuapp.hooks.Base;
 import org.example.automation.functionaltesting.theInternetherokuapp.page.DynamicControlPage;
